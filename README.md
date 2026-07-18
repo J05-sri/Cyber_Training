@@ -12,6 +12,14 @@ To run the notebook locally, you will need:
 *   Python 3.x
 *   Jupyter Notebook or JupyterLab
 
+## 📊 Dataset
+
+The dataset used for this cyber training is hosted on Kaggle due to file size constraints. 
+
+*   **Download the Dataset here:** [Kaggle Dataset Link](https://www.kaggle.com/datasets/dhrubangtalukdar/cybersecurity-threat-detection-dataset)
+
+Please download the CSV file from the link above and place it directly into the root of this project directory before running the Jupyter Notebook.
+
 ### Installation
 
 1. Clone the repository:
